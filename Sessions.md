@@ -2,6 +2,8 @@
 
 **Presenter**: Sandy Agbottah
 
+**Type**: Workshop
+
 **Description**: Introduction to basic electronics. Everyday we use all kinds of electronics from our light bulb, to fans, radio, christmas lights and we have no idea it works. Too many of us think this is white man magic. If you join this hands-on session, you will know how these things work. In this session those who come to SFD can build simple LED circuits and more. 
 
 * Basic Circuits 
