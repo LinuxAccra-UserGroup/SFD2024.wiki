@@ -15,13 +15,15 @@ Laud Bentil
 #### Members
 
 #### Duties
-* Oversee Venue Setup
+* Oversee Venue Setup ( Registration Stand, Conference Room, Labs, Corridor Space)
+* Hoist Banners, etc.
 * Get, check and audit equipment
 * Extension boards
 * Streaming
 * Available Rooms
 * Tables
 * Chairs
+* Stands
 * Refreshment
 
 
