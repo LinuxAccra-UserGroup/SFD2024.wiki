@@ -15,7 +15,7 @@ Break | 11:20 - 11:35 |  
 Presentation 3 | 11:35 - 11:55 | GOIF
 Presentation 4 <br/> *Linux Accra Meeting Announcement + leaflets | 11:55 - 12:15 |  Yvonne Darko
 Lunch | 12:15 - 12:45 |  
-Workshops (Lab 1) - | 12:45 - 14:45 |  
+Workshops (Lab 1) - Wikidata, SparQL And App Development | 12:45 - 14:45 |  GOIF
 Workshops (Lab 2) - Electronics for Everyone | 12:45 - 14:45 | Sandy Agbottah	
 Workshops (Lab 3) -  | 12:45 - 14:45 |  
 Floor Sessions | 12:45 - 14:45 |  
