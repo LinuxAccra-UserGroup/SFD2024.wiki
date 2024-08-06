@@ -16,6 +16,7 @@ Part 2
 * 555 Timer IC
 * Arduino
 
+
 ## Wikidata, SparQL And App Development
 
 **Presenter**: Yvonne Darko
@@ -24,6 +25,9 @@ Part 2
 
 **Place**: Lab. 1
 
+**Description**: 
+
+
 ## Imagery for OSM
 
 **Presenter**: Yvonne Darko
@@ -31,5 +35,8 @@ Part 2
 **Type**: Workshop
 
 **Place**: Lab. 3
+
+**Description**: 
+
 
 ## Session X
