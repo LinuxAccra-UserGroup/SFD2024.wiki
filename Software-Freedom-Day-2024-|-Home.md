@@ -1,6 +1,6 @@
-## Welcome to the SFD2024 wiki!
+Welcome to the Software Freedom Day 2024 (SFD2024) wiki!
 
-Software Freedom Day 2024 is inspired by the theme:  
+SFD2024 is inspired by the theme:  
 
 **“Open source opportunities with multi-modal generative AI and economic development”**.
 
