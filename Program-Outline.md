@@ -12,8 +12,8 @@ Interactive Session | 10:30 - 10:40 |  
 Presentation 1 | 10:40 - 11:00 |  *
 Presentation 2 | 11:00 - 11:20 |  *
 Break | 11:20 - 11:35 |  
-Presentation 3 | 11:35 - 11:55 | GOIF
-Presentation 4 <br/> *Linux Accra Meeting Announcement + leaflets | 11:55 - 12:15 |  Yvonne Darko
+Presentation 3 - Wikidata, SparQL And App Development  | 11:35 - 11:55 | GOIF
+Presentation 4 - Imagery for OSM <br/> *Linux Accra Meeting Announcement + leaflets | 11:55 - 12:15 |  Yvonne Darko
 Lunch | 12:15 - 12:45 |  
 Workshops (Lab 1) - Wikidata, SparQL And App Development | 12:45 - 14:45 |  GOIF
 Workshops (Lab 2) - Electronics for Everyone | 12:45 - 14:45 | Sandy Agbottah	
