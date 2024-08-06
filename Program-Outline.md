@@ -17,7 +17,7 @@ Presentation 4 <br/> *Linux Accra Meeting Announcement + leaflets | 11:55 - 12:1
 Lunch | 12:15 - 12:45 |  
 Workshops (Lab 1) - Wikidata, SparQL And App Development | 12:45 - 14:45 |  GOIF
 Workshops (Lab 2) - Electronics for Everyone | 12:45 - 14:45 | Sandy Agbottah	
-Workshops (Lab 3) -  | 12:45 - 14:45 |  
+Workshops (Lab 3) - Imagery for OSM | 12:45 - 14:45 |  Yvonne Darko
 Floor Sessions | 12:45 - 14:45 |  
 
 </div></b>
