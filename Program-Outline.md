@@ -9,8 +9,8 @@ Welcome by AITI | 10:00 - 10:05 |  
 Welcome by Linux Accra (about SFD)<br/> *Outline for the event. <br/> *Linux Accra Meeting Announcement + leaflets | 10:05 - 10:15 | Mr. Sabra Asante
 The theme explained | 10:15 - 10:30 | Laud Bentil
 Interactive Session | 10:30 - 10:40 |  
-Presentation 1 | 10:40 - 11:00 |  
-Presentation 2 | 11:00 - 11:20 |  
+Presentation 1 | 10:40 - 11:00 |  *
+Presentation 2 | 11:00 - 11:20 |  *
 Break | 11:20 - 11:35 |  
 Presentation 3 | 11:35 - 11:55 | GOIF
 Presentation 4 <br/> *Linux Accra Meeting Announcement + leaflets | 11:55 - 12:15 |  Yvonne Darko
