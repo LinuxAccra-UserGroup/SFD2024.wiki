@@ -24,6 +24,12 @@ Part 2
 
 **Place**: Lab. 1
 
-## Session X
+## Imagery for OSM
+
+**Presenter**: Yvonne Darko
+
+**Type**: Workshop
+
+**Place**: Lab. 3
 
 ## Session X
