@@ -16,7 +16,13 @@ Part 2
 * 555 Timer IC
 * Arduino
 
-## Session X
+## Wikidata, SparQL And App Development
+
+**Presenter**: Yvonne Darko
+
+**Type**: Workshop
+
+**Place**: Lab. 1
 
 ## Session X
 
