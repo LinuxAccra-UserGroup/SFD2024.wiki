@@ -13,6 +13,7 @@ Laud Bentil
 
 ## Technical Team (open roles)<br />
 #### Members
+* Yao Barani Adzikah
 
 #### Duties
 * Oversee Venue Setup ( Registration Stand, Conference Room, Labs, Corridor Space)
