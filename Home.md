@@ -2,7 +2,7 @@ Welcome to the Software Freedom Day 2024 (SFD2024) wiki!
 
 SFD2024 is inspired by the theme:  
 
-**“Open source opportunities with multi-modal generative AI and economic development”**.
+**“Open source opportunities, multi-modal generative AI, economic development”**.
 
 It also marks the **20th year** of the Linux Accra User Group and its diverse members base in Ghana and beyond.
 
