@@ -23,9 +23,9 @@ Part 2
 
 **Type**: Workshop
 
-**Place**: Lab. 1
+**Place**: Conference Room
 
-**Description**: 
+**Description**: Introduction to app development using wikidata as a data store and SparQL as a query language. Leverage these accessible tools to build powerful useful apps. Join to see how such apps can be built and leave with the skills to build similar apps of your own. 
 
 
 ## Imagery for OSM
@@ -36,7 +36,8 @@ Part 2
 
 **Place**: Lab. 3
 
-**Description**: 
+**Description**: Last year’s presentation showed various use cases of the address mapping system leveraging OSM. Join this year’s session to build skills and understand the methodology of how the addresses are mapped. These can be further applied to your own use cases.
+
 
 
 ## Session X
