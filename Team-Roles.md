@@ -26,6 +26,10 @@ Laud Bentil
 * Chairs
 * Stands
 * Refreshment
+* Projector Adapters - VGA - HDMI
+* Projector Adapters - HDMI - HDMI
+* Projector Adapters - apple - HDMI
+* Pendrive
 
 
 ## Design, PR & Communications (open roles)<br />
