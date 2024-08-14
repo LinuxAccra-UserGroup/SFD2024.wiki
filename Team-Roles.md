@@ -30,6 +30,7 @@ Laud Bentil
 * Projector Adapters - HDMI - HDMI
 * Projector Adapters - apple - HDMI
 * Pendrive
+* Laser Pointer
 
 
 ## Design, PR & Communications (open roles)<br />
