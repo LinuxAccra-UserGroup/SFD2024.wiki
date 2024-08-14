@@ -19,7 +19,7 @@ Part 2
 
 ## Wikidata, SparQL And App Development
 
-**Presenter**: Yvonne Darko
+**Presenter**: GOIF
 
 **Type**: Workshop
 
