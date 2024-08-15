@@ -50,3 +50,6 @@ Laud Bentil
 
 #### Duties
 * Invite schools
+
+## Volunteers
+* Enock Seth Nyamador
