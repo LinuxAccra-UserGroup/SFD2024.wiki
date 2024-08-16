@@ -54,3 +54,13 @@ Laud Bentil
 
 ## Volunteers
 * Enock Seth Nyamador
+
+
+# Team Co-ordination
+## Planning 
+- Linux Accra User Group SFD2024 wiki
+- Team Shared doc (limited access)
+
+## Multi-channel Communication
+- Email
+- Element? 
