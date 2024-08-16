@@ -39,5 +39,4 @@ Part 2
 **Description**: Last year’s presentation showed various use cases of the address mapping system leveraging OSM. Join this year’s session to build skills and understand the methodology of how the addresses are mapped. These can be further applied to your own use cases.
 
 
-
-## Session X
+## Spatial without Compromise; Open Source GIS for Everyone
