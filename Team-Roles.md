@@ -20,6 +20,7 @@ Laud Bentil
 * Hoist Banners, etc.
 * Get, check and audit equipment
 * Extension boards
+* Internet Availability
 * Streaming
 * Available Rooms
 * Tables
