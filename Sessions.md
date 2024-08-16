@@ -40,3 +40,11 @@ Part 2
 
 
 ## Spatial without Compromise; Open Source GIS for Everyone
+
+**Presenter**: Enock Seth Nyimador
+
+**Type**: Workshop
+
+**Place**: Lab. 3
+
+**Description**:
