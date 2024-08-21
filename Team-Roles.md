@@ -54,6 +54,7 @@ Laud Bentil
 
 ## Volunteers
 * Enock Seth Nyamador
+* Rexford Nyarko
 * Ethel Lyn Bentil
 
 ***
