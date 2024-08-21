@@ -39,7 +39,7 @@ Laud Bentil
 
 #### Duties
 * Design
-* Publicize
+* Publicize offline and Online
 * Print
 * Take pictures
 * Take videos
