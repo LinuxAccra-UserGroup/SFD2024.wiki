@@ -11,7 +11,7 @@ The theme explained | 10:15 - 10:30 | Laud Bentil
 Interactive Session | 10:30 - 10:40 |  
 Presentation 1 | 10:40 - 11:00 | TBA
 5 min break | 11:00 - 11:05 |
-Presentation 2 | 11:05 - 11:25 | TBA
+Introduction to Game Engines | 11:05 - 11:25 | TBA
 Break | 11:25 - 11:40 |  
 Presentation 3 - Wikidata, SparQL And App Development  | 11:40 - 12:00 | GOIF
 5 min break | 12:00 - 12:05 |
