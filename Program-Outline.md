@@ -5,8 +5,8 @@ Preparations | 2 Weeks - Day Before |  
 Team Arrivals | 08:00 prompt |  
 Team Preparation | 08:10 - 09:00 |  
 Attendee Registration / Check In | 09:00 - 10:00 |  
-Welcome by AITI | 10:00 - 10:05 |  
-Welcome by Linux Accra (about SFD) <ul><li>Outline for the event<li></li>Linux Accra Meeting Announcement + leaflets</li></ul> | 10:05 - 10:15 | Mr. Sabra Asante
+Welcome by AITI | 10:00 - 10:05 |  KI-GACE
+Welcome by Linux Accra (about SFD) <ul><li>Outline for the event<li></li>Linux Accra Meeting Announcement + leaflets</li></ul> | 10:05 - 10:15 | Mr. Sabra Asante, Laud Bentil
 The theme explained | 10:15 - 10:30 | Laud Bentil
 Interactive Session | 10:30 - 10:40 |  
 Presentation 1 | 10:40 - 11:00 | TBA
