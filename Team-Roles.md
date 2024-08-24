@@ -23,7 +23,7 @@ Laud Bentil
 * Extension boards
 * Internet Availability
 * Streaming
-* Virtual Session
+* Teleconference
 * Available Rooms
 * Tables
 * Chairs
