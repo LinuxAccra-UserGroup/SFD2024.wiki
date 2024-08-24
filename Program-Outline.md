@@ -11,13 +11,13 @@ The theme explained | 10:15 - 10:30 | Laud Bentil
 Interactive Session | 10:30 - 10:40 |  
 Presentation 1 | 10:40 - 11:00 | TBA
 5 min break | 11:00 - 11:05 |
-Introduction to Game Engines | 11:05 - 11:25 | TBA
+Introduction to Game Engines | 11:05 - 11:25 | John Adjei
 Break | 11:25 - 11:40 |  
-Presentation 3 - Wikidata, SparQL And App Development  | 11:40 - 12:00 | GOIF
+Presentation 3 - Wikidata, SparQL And App Development  | 11:40 - 12:00 | Abdulfatai Mustapha (GOIF)
 5 min break | 12:00 - 12:05 |
 Presentation 4 - Imagery for OSM  <ul><li>Linux Accra Meeting Announcement + leaflets </li></ul> | 12:05 - 12:25 |  Yvonne Darko
 Lunch | 12:25 - 12:55 |  
-Workshops (Lab 1) - Wikidata, SparQL And App Development | 12:55 - 14:55 | GOIF
+Workshops (Lab 1) - Wikidata, SparQL And App Development | 12:55 - 14:55 | Abdulfatai Mustapha (GOIF)
 Workshops (Lab 2) - Electronics for Everyone | 12:55 - 14:55 | Sandy Agbottah	
 Workshops (Lab 3) - Imagery for OSM | 12:55 - 14:55 |  Yvonne Darko
 Floor Sessions | 12:55 - 14:55 |  
