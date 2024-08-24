@@ -4,6 +4,7 @@ Laud Bentil
 
 ## Program Team (open roles)<br />
 #### Members
+* Rashida Ibrahim
 
 #### Duties
 * Registration
