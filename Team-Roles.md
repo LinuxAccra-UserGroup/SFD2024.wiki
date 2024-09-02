@@ -15,7 +15,7 @@ Laud Bentil
 ## Technical Team (open roles)<br />
 #### Members
 * Yao Barani Adzikah
-* Yvonne Darko (Streaming)
+
 
 #### Duties
 * Oversee Venue Setup ( Registration Stand, Conference Room, Labs, Corridor Space)
@@ -59,6 +59,7 @@ Laud Bentil
 * Enock Seth Nyamador
 * Rexford Nyarko
 * Ethel Lyn Bentil
+* Yvonne Darko
 
 ***
 
