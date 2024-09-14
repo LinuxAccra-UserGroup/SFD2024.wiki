@@ -60,7 +60,7 @@ Part 2
 **Sessions**: 2
 
 
-## Title: LegalData Webapp Using Wikidata
+## LegalData Webapp Using Wikidata
 
 **Presenter**: Lorenzo Cabrini
 
