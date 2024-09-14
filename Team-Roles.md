@@ -23,7 +23,7 @@ Laud Bentil
 
 #### Duties
 * Oversee Venue Setup ( Registration Stand, Conference Room, Labs, Corridor Space)
-* Hoist Banners, etc.
+* Hoist Banners,Flags etc.
 * Get, check and audit equipment
 * Extension boards
 * Internet Availability
