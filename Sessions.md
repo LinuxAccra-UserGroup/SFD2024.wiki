@@ -59,5 +59,18 @@ Part 2
 
 **Sessions**: 2
 
+
+## Title: LegalData Webapp Using Wikidata
+
+**Presenter**: Lorenzo Cabrini
+
+**Type**: Workshop
+
+**Place**: Lab. 3
+
+**Description**: Application Demo. How the code works. 
+
+**Sessions**: 1
+
 ---
 1 session: 25mins
