@@ -14,6 +14,8 @@ Laud Bentil
 
 
 ## Technical Team (open roles)<br />
+- Link up with venue's technical team. 
+
 #### Members
 * Yao Barani Adzikah
 * Sarah Aryee
