@@ -68,7 +68,7 @@ Part 2
 
 **Place**: Lab. 3
 
-**Description**: Application Demo. How the code works. 
+**Description**: 
 
 **Sessions**: 1
 
