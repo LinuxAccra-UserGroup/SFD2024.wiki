@@ -1,3 +1,5 @@
+*!!!*THIS WIKI IS NOW ARCHIVED! SERVICE PROVIDER TO BE CONTRACTED.!!!**
+
 ## Introduction
 This wiki attempts to simplify and recommends steps and tools for a either live streaming or recording videos for publication.
 
