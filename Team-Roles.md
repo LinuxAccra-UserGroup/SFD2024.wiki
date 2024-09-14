@@ -5,6 +5,7 @@ Laud Bentil
 ## Program Team (open roles)<br />
 #### Members
 * Rashida Ibrahim
+* Sarah Aryee
 
 #### Duties
 * Registration
@@ -18,7 +19,7 @@ Laud Bentil
 
 #### Members
 * Yao Barani Adzikah
-* Sarah Aryee
+* Joseph Agbakpe-kafui
 
 #### Duties
 * Oversee Venue Setup ( Registration Stand, Conference Room, Labs, Corridor Space)
