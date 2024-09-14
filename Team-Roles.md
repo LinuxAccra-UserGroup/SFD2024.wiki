@@ -51,6 +51,7 @@ Laud Bentil
 ## Schools Team 
 #### Members
 * Habib Ibrahim Koranteng
+* Ayatullah K. Mensah
 
 #### Duties
 * Invite schools
@@ -60,6 +61,7 @@ Laud Bentil
 * Rexford Nyarko
 * Ethel Lyn Bentil
 * Yvonne Darko
+* Abigail Darko
 
 ***
 
