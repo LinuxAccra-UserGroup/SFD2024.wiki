@@ -49,13 +49,19 @@ Part 2
 
 ## Spatial without Compromise; Open Source GIS for Everyone
 
-**Presenter**: Enock Seth Nyimador
+**Presenter**: Enock Seth Nyamador
 
 **Type**: Workshop
 
-**Place**: Lab. 3
+**Place**: Online
 
-**Description**:
+**Description**: Geographic Information Systems (GIS) have become increasingly important for everyday tasks such as urban planning, land management, and transportation logistics. With QGIS, a free and open-source GIS software, we can easily analyze spatial data to solve local challenges. In this session we will explore how you can apply GIS in your work.
+
+Requirements:
+- Please install QGIS, here is a guide: https://courses.spatialthoughts.com/install-qgis-ltr.html 
+- Please come with a problem or idea where you would like to apply QGIS, or consider yourself working for an utility company or advertisement agency who wants to keep track of your assets, etc
+- **Useful**:  https://www.qgistutorials.com/en/
+- Recommended: [Geospatial Revolution (YouTube videos)](https://www.youtube.com/watch?v=poMGRbfgp38) Episode 1-5
 
 **Sessions**: 2
 
