@@ -5,7 +5,10 @@ Laud Bentil
 ## Program Team (open roles)<br />
 #### Members
 * Rashida Ibrahim
+* Naa Dromo
 * Sarah Aryee
+* Gameli Anyam
+* Bright Morkli
 
 #### Duties
 * Registration
@@ -42,6 +45,7 @@ Laud Bentil
 
 ## Design, PR & Communications (open roles)<br />
 #### Members
+* Tracy Aboagye
 
 #### Duties
 * Design
