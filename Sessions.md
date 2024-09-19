@@ -21,9 +21,9 @@ Part 2
 * Arduino
 
 
-## Wikidata, SparQL And App Development
+## LegalData Webapp Using Wikidata, SparQL And App Development
 
-**Presenter**: GOIF
+**Presenter**: Lorenzo Cabrini
 
 **Type**: Workshop
 
@@ -63,19 +63,3 @@ Part 2
 - **Recommendation**: for some more inspiration please watch [The Geospatial Revolution series](https://www.geospatialrevolution.psu.edu/)
 
 **Sessions**: 2
-
-
-## LegalData Webapp Using Wikidata
-
-**Presenter**: Lorenzo Cabrini
-
-**Type**: Workshop
-
-**Place**: Lab. 3
-
-**Description**: 
-
-**Sessions**: 1
-
----
-1 session: 25mins
